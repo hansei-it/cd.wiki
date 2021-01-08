@@ -1,12 +1,9 @@
 # 한세대학교 IT학부의 캡스톤디자인 교과목 진행 내역
 
 ## 2020년 캡스톤 디자인 교과목 조별 GitHub 저장소
-* [1조 저장소](https://github.com/Leeharin115/dnw2020)
-* [2조 저장소](https://github.com/2team-gamza/potato2020)
-* [3조 저장소](https://github.com/ChoiJunHwanzz/covid-2020)
-* [4조 저장소](https://github.com/JeongYunMi/ymandseniors2020)
-* [5조 저장소](https://github.com/chloe73/coronaplzgoaway2020)
-* [6조 저장소](https://github.com/bigfile57/homeless2020)
-
-
-- [테스트 페이](newpage_test1)
+* [1조 저장소](https://github.com/Leeharin115/dnw2020)  [[나만의 코디를 위한 웹서비스](https://github.com/Leeharin115/dnw2020/wiki)]
+* [2조 저장소](https://github.com/2team-gamza/potato2020)  [[지역 중고거래를 위한 웹서비스](https://github.com/2team-gamza/potato2020/wiki)]
+* [3조 저장소](https://github.com/ChoiJunHwanzz/covid-2020)  [[다국어 번역 학습 스마트폰 앱](https://github.com/ChoiJunHwanzz/covid-2020/wiki/%EA%B8%B0%EB%A7%90-%EB%B0%9C%ED%91%9C)]
+* [4조 저장소](https://github.com/JeongYunMi/ymandseniors2020)  [[유니티 캐릭터 미션 수행 게임](https://github.com/JeongYunMi/ymandseniors2020/wiki)]
+* [5조 저장소](https://github.com/chloe73/coronaplzgoaway2020)  [[코로나 19 주요 정보 모니터링 웹](https://github.com/chloe73/coronaplzgoaway2020/wiki)]
+* [6조 저장소](https://github.com/bigfile57/homeless2020)  [[환경에 따라 변하는 메뉴 & 레시피 추천 웹서비스](https://github.com/bigfile57/capstone_6/wiki)]
