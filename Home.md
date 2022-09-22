@@ -1,5 +1,12 @@
 # 한세대학교 IT학부의 캡스톤디자인 교과목 진행 내역
 
+## 2022년 갭스톤 디자인 교과목 조별 GitHub 저장소
+* [1조 저장소](https://github.com/kyoungyoung/project) [[영화 및 OTT 평가 웹서비스](https://github.com/kyoungyoung/project/wiki)] - **김경영**, 김민석, 김승연, 최재욱, 이진영
+* [2조 저장소](https://github.com/potatocapstoneteam/capstoneproject) [[웹 기반 슈팅 대전 게임](https://github.com/potatocapstoneteam/capstoneproject/wiki)] - **박현호**, 임송재, 안호빈, 김효성, 박청조
+* [3조 저장소](https://github.com/marvic1130/blinkingrecognitionproject) [[눈 깜박임 수업 집중도 분석 웹](https://github.com/marvic1130/blinkingrecognitionproject/wiki)] - **강예성**, 김재윤, 차정석, 강혜미, 이미지
+* [4조 저장소](https://github.com/joonhyung-choi/course-registration-web) [[기능형 수강신청 웹 서비스](https://github.com/joonhyung-choi/course-registration-web/wiki)] - **최준형**, 현창민, 이명재, 김지성, 조금주
+* [5조 저장소](https://github.com/yejin0509/group-github22) [[발달 장애인을 위한 교육 학습 웹](https://github.com/yejin0509/group-github22/wiki)] - **문예진**, 송영선, 이유정, 정혜린   
+
 ## 2020년 캡스톤 디자인 교과목 조별 GitHub 저장소
 * [1조 저장소](https://github.com/Leeharin115/dnw2020)  [[나만의 코디를 위한 웹서비스](https://github.com/Leeharin115/dnw2020/wiki)]
 * [2조 저장소](https://github.com/2team-gamza/potato2020)  [[지역 중고거래를 위한 웹서비스](https://github.com/2team-gamza/potato2020/wiki)]
