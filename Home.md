@@ -1,7 +1,7 @@
 # 한세대학교 IT학부의 캡스톤디자인 교과목 진행 내역
 ## 2023년 갭스톤 디자인 교과목 조별 GitHub 저장소
 * [1조 저장소](https://github.com/Marvic1130/gomoku) [[AI기반 Unity CrossPlatform 오목 게임](https://github.com/Marvic1130/gomoku/wiki)] - **강예성**, 박희준, 김지현, 김경민
-* [2조 저장소](https://github.com/Marvic1130/gomoku) [[야구 초보자를 위한 정보 제공 서비스 웹](https://github.com/Marvic1130/gomoku/wiki)] - **권예진**, 김강현, 김해인, 송태진, 손도희
+* [2조 저장소](https://github.com/rnjsdpwls/kbopedia) [[야구 초보자를 위한 정보 제공 서비스 웹](https://github.com/rnjsdpwls/kbopedia/wiki)] - **권예진**, 김강현, 김해인, 송태진, 손도희
 * [3조 저장소](https://github.com/DevSeon9/hansei_chatbot) [[Hansei Chatbot](https://github.com/DevSeon9/hansei_chatbot/wiki)] - **서준성**, 김송현, 김태영, 이실환, 이현준
 
 ## 2022년 갭스톤 디자인 교과목 조별 GitHub 저장소
