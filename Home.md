@@ -1,10 +1,18 @@
 # 한세대학교 IT학부의 캡스톤디자인 교과목 진행 내역
-## 2023년 갭스톤 디자인 교과목 조별 GitHub 저장소
+## 2025년 1학기 졸업프로젝트1 교과목 조별 Github 저장소
+* [[1조 - 한모 : 과팅 매칭 서비스](https://github.com/DevOpsSociety/Hanmo/wiki)] - **박다혜**/김예람/박지훈/유상진/이경환
+* [[2조 - ](https://github.com/kimhaneu1/capstone_project/wiki)] - **김하늘**/김선영
+* [[3조 - ](https://github.com/Yongsu01/HSP/wiki)] - **장지현**/조민기/조용수/김주민
+* [[4조 - ](https://github.com/Jecroia/2025GP/wiki)] - **임명혁**/허영유
+* [[5조 - ](https://github.com/dlsdud01/2025_Graduate_Project/wiki)] - **최인영**/문정필/지승용
+
+
+## 2023년 캡스톤 디자인 교과목 조별 GitHub 저장소
 * [1조 저장소](https://github.com/Marvic1130/gomoku) [[AI기반 Unity CrossPlatform 오목 게임](https://github.com/Marvic1130/gomoku/wiki)] - **강예성**, 박희준, 김지현, 김경민
 * [2조 저장소](https://github.com/rnjsdpwls/kbopedia) [[야구 초보자를 위한 정보 제공 서비스 웹](https://github.com/rnjsdpwls/kbopedia/wiki)] - **권예진**, 김강현, 김해인, 송태진, 손도희
 * [3조 저장소](https://github.com/DevSeon9/hansei_chatbot) [[Hansei Chatbot](https://github.com/DevSeon9/hansei_chatbot/wiki)] - **서준성**, 김송현, 김태영, 이실환, 이현준
 
-## 2022년 갭스톤 디자인 교과목 조별 GitHub 저장소
+## 2022년 캡스톤 디자인 교과목 조별 GitHub 저장소
 * [1조 저장소](https://github.com/kyoungyoung/project) [[영화 및 OTT 평가 웹서비스](https://github.com/kyoungyoung/project/wiki)] - **김경영**, 김민석, 김승연, 최재욱, 이진영
 * [2조 저장소](https://github.com/potatocapstoneteam/capstoneproject) [[웹 기반 슈팅 대전 게임](https://github.com/potatocapstoneteam/capstoneproject/wiki)] - **박현호**, 임송재, 안호빈, 김효성, 박청조
 * [3조 저장소](https://github.com/marvic1130/videoprocessingbasedLectureevaluation) [[AI 기반 강의평가 웹 서비스](https://github.com/marvic1130/videoprocessingbasedLectureevaluation/wiki)] - **강예성**, 김재윤, 차정석, 강혜미, 이미지
