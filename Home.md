@@ -2,8 +2,8 @@
 ## 2025년 1학기 졸업프로젝트1 교과목 조별 Github 저장소
 * [[1조 - 한모 : 과팅 매칭 서비스](https://github.com/DevOpsSociety/Hanmo/wiki)] - **박다혜**/김예람/박지훈/유상진/이경환
 * [[2조 - Odd Omok : 뭔가 이상한 오목 ](https://github.com/kimhaneu1/capstone_project/wiki)] - **김하늘**/김선영
-* [[3조 - https://github.com/Yongsu01/HSP/wiki](https://github.com/Yongsu01/HSP/wiki)] - **장지현**/조민기/조용수/김주민
-* [[4조 - ](https://github.com/Jecroia/2025GP/wiki)] - **임명혁**/허영유
+* [[3조 - FitU : 운동 보조 서비스 SW](https://github.com/Yongsu01/HSP/wiki)] - **장지현**/조민기/조용수/김주민
+* [[4조 - PDF 악보 뷰어 및 필기 어플리케이션](https://github.com/Jecroia/2025GP/wiki)] - **임명혁**/허영유
 * [[5조 - 스마트 홈 케어 시스템](https://github.com/dlsdud01/2025_Graduate_Project/wiki)] - **최인영**/문정필/지승용
 
 
