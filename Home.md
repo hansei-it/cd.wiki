@@ -4,7 +4,7 @@
 * [[2조 - Odd Omok : 뭔가 이상한 오목 ](https://github.com/kimhaneu1/capstone_project/wiki)] - **김하늘**/김선영
 * [[3조 - FitU : 운동 보조 서비스 SW](https://github.com/Yongsu01/HSP/wiki)] - **장지현**/조민기/조용수/김주민
 * [[4조 - PDF 악보 뷰어 및 필기 어플리케이션](https://github.com/Jecroia/2025GP/wiki)] - **임명혁**/허영유
-* [[5조 - 스마트 홈 케어 시스템](https://github.com/dlsdud01/2025_Graduate_Project/wiki)] - **최인영**/문정필/지승용
+* [[5조 - 소동물 스마트 케어 시스템](https://github.com/dlsdud01/2025_Graduate_Project/wiki)] - **최인영**/문정필/지승용
 
 
 ## 2023년 캡스톤 디자인 교과목 조별 GitHub 저장소
