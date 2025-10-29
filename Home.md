@@ -1,4 +1,15 @@
 # 한세대학교 IT학부의 캡스톤디자인 교과목 진행 내역
+## 2025년 2학기 캡스톤 디자인 교과목 조별 GitHub 저장소
+* [[1조 - ](https://github.com/Three-Fools-at-Hansei/Team-1/wiki)] - **신민서**/이재인/오승윤
+* [[2조 - ](https://github.com/choigyuseong/cloudify-back/wiki)] - **최규성**/김보규/윤여록/홍성준/구지환
+  * [추가](https://github.com/boguuu/cloudyprotomain)
+* [[3조 - ](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki)] - **조상현**/안세현/채성우/한시원
+* [[4조 - ](https://github.com/DYM-DrawYourMind/DYM/wiki)] - **유재웅**/김태남/조민기/이경환/박지훈
+* [[5조 - ](https://github.com/wjdgh0628/open_source_5/wiki)] - **권정호**/심태형/이유진/김태영
+* [[6조 - ](https://github.com/seohyunu721/capstonedesign_team6/wiki)] - **서현우**/송현준/김유빈/주민진
+
+
+
 ## 2025년 1학기 졸업프로젝트1 교과목 조별 Github 저장소
 * [[1조 - 한모 : 과팅 매칭 서비스](https://github.com/DevOpsSociety/Hanmo/wiki)] - **박다혜**/김예람/박지훈/유상진/이경환
 * [[2조 - Odd Omok : 뭔가 이상한 오목 ](https://github.com/kimhaneu1/capstone_project/wiki)] - **김하늘**/김선영
