@@ -1,11 +1,11 @@
 # 한세대학교 IT학부의 캡스톤디자인 교과목 진행 내역
 ## 2025년 2학기 캡스톤 디자인 교과목 조별 GitHub 저장소
-* [[1조 - ](https://github.com/Three-Fools-at-Hansei/Team-1/wiki)] - **신민서**/이재인/오승윤
-* [[2조 - ](https://github.com/choigyuseong/cloudify-back/wiki)] - **최규성**/김보규/윤여록/홍성준/구지환 [추가](https://github.com/boguuu/cloudyprotomain)
-* [[3조 - ](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki)] - **조상현**/안세현/채성우/한시원
-* [[4조 - ](https://github.com/DYM-DrawYourMind/DYM/wiki)] - **유재웅**/김태남/조민기/이경환/박지훈
-* [[5조 - ](https://github.com/wjdgh0628/open_source_5/wiki)] - **권정호**/심태형/이유진/김태영
-* [[6조 - ](https://github.com/seohyunu721/capstonedesign_team6/wiki)] - **서현우**/송현준/김유빈/주민진
+* [[1조 - (가) 유니티 협력 MRPG 게임 ](https://github.com/Three-Fools-at-Hansei/Team-1/wiki)] - **신민서**/이재인/오승윤
+* [[2조 - Cloudify (음악 추천 API 서버) ](https://github.com/choigyuseong/cloudify-back/wiki)] - **최규성**/김보규/윤여록/홍성준/구지환 [추가](https://github.com/boguuu/cloudyprotomain)
+* [[3조 - 대용량 사진 뷰어 (How Big It Is? -> HBI)](https://github.com/csh6779/2025_CapstoneDesign_TEAM_3/wiki)] - **조상현**/안세현/채성우/한시원
+* [[4조 - Draw your mind - DYM](https://github.com/DYM-DrawYourMind/DYM/wiki)] - **유재웅**/김태남/조민기/이경환/박지훈
+* [[5조 - 한세대학교 3D 캠퍼스맵 (Hansei 3D Map)](https://github.com/wjdgh0628/open_source_5/wiki)] - **권정호**/심태형/이유진/김태영
+* [[6조 - (가) 내게 맞는 노래 추천](https://github.com/seohyunu721/capstonedesign_team6/wiki)] - **서현우**/송현준/김유빈/주민진
 
 
 
