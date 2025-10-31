@@ -1,4 +1,9 @@
 # 한세대학교 IT학부의 캡스톤디자인 교과목 진행 내역
+## 2025년 2학기 졸업프로젝트2 교과목 조별 Github 저장소
+* [[1조 - FitU 2]( https://github.com/Yongsu01/FitU)] - **조용수**/장지현/김주민/조민기/정소영
+* [[2조 - FlowPlan](https://github.com/DevOpsSociety/FlowPlan/wiki)] - **김태남**/이경환/유상진/박다혜/박지훈
+* [[3조 - FirstTrip - 함께 여행을...](https://github.com/wogns-kim/Graduation/wiki)] - **심태형**/임지원/최운형/김재훈/권정호/박채은
+
 ## 2025년 2학기 캡스톤 디자인 교과목 조별 GitHub 저장소
 * [[1조 - (가) 유니티 협력 MRPG 게임 ](https://github.com/Three-Fools-at-Hansei/Team-1/wiki)] - **신민서**/이재인/오승윤
 * [[2조 - Cloudify (음악 추천 API 서버) ](https://github.com/choigyuseong/cloudify-back/wiki)] - **최규성**/김보규/윤여록/홍성준/구지환 [추가](https://github.com/boguuu/cloudyprotomain)
@@ -6,8 +11,6 @@
 * [[4조 - Draw your mind - DYM](https://github.com/DYM-DrawYourMind/DYM/wiki)] - **유재웅**/김태남/조민기/이경환/박지훈
 * [[5조 - 한세대학교 3D 캠퍼스맵 (Hansei 3D Map)](https://github.com/wjdgh0628/open_source_5/wiki)] - **권정호**/심태형/이유진/김태영
 * [[6조 - (가) 내게 맞는 노래 추천](https://github.com/seohyunu721/capstonedesign_team6/wiki)] - **서현우**/송현준/김유빈/주민진
-
-
 
 ## 2025년 1학기 졸업프로젝트1 교과목 조별 Github 저장소
 * [[1조 - 한모 : 과팅 매칭 서비스](https://github.com/DevOpsSociety/Hanmo/wiki)] - **박다혜**/김예람/박지훈/유상진/이경환
