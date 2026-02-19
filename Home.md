@@ -1,4 +1,4 @@
-# 한세대학교 IT학부의 졸업프로젝트 & 캡스톤디자인 교과목 진행 내역
+# 한세대학교 IT학부의 졸업프로젝트 & 캡스톤디자인 교과목 플젝
 ## 2025년 2학기 졸업프로젝트2 교과목 조별 Github 저장소
 * [[1조 - FitU 2]( https://github.com/Yongsu01/FitU)] - **조용수**/장지현/김주민/조민기/정소영
 * [[2조 - FlowPlan](https://github.com/DevOpsSociety/FlowPlan/wiki)] - **김태남**/이경환/유상진/박다혜/박지훈
