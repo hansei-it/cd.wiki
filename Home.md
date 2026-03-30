@@ -1,4 +1,9 @@
 # 한세대학교 IT학부의 졸업프로젝트 & 캡스톤디자인 교과목
+## 2026년 1학기 졸업프로젝트1 교과목 조별 Github 저장소
+* [[1조 - AI 모델 기반 AI 생성 이미지, 동영상 판별 시스템]( https://github.com/KimIl0207/2026_Graduation_project/wiki)] - **이일호**/정창욱/채성우/신승준/박성현
+* [[2조 - 수어 사용자 참여형 앱+게임+데이터 활용](https://github.com/seungjae23/2026-Graduation-Project/wiki)] - **백승재**/김효원/백세희/오지성/조수혁
+* [[3조 - AI 기반 배터리 화재 징후 예측 및 자동 차단 시스템](https://github.com/jaewoongyoo/2026-HSU-CSE_Graduation_Project-BMS/wiki)] - **유재웅**/김태남/최규성/조상현/송승준/한시원
+
 ## 2025년 2학기 졸업프로젝트2 교과목 조별 Github 저장소
 * [[1조 - FitU 2]( https://github.com/Yongsu01/FitU)] - **조용수**/장지현/김주민/조민기/정소영
 * [[2조 - FlowPlan](https://github.com/DevOpsSociety/FlowPlan/wiki)] - **김태남**/이경환/유상진/박다혜/박지훈
