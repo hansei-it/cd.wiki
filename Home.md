@@ -8,7 +8,7 @@
 * [[1조 - 범용 산업 설비 통합 관제 플랫폼 (Universal Equipment Monitoring Dashboard)](https://github.com/jaewoongyoo/2026_Capstone_Team1/wiki)] - **유재웅**/이일호/송승준/김태남
 * [[2조 - 리얼타임 하이브리드 비주얼 노벨](https://github.com/ajtwoddlgnsdl/GPT2team/wiki)] - **정진하**/김재훈/전혜민/최하람
 * [[3조 - The Last Rune (라스트 룬)](https://github.com/Bandiyesol/2026-1-capstone/wiki)] - **정홍식**/이태경/박이솔/신동우
-* [[4조 - SNOW (Smart Note Organizer for Web)](https://github.com/gitjs523/GPT_CapstoneDesign/wiki)] - **오지성**
+* [[4조 - SNOW (Smart Note Organizer for Web)](https://github.com/gitjs523/GPT_CapstoneDesign/wiki)] - **오지성**/최규성/조수혁/인병준 
 * [[5조 - 돈킴이(DonKimi)](https://github.com/Seonggyu0806/team5/wiki)] - **박성규**/한태경/조성준/최유진/송용욱
 
 ## 2025년 2학기 졸업프로젝트2 교과목 조별 Github 저장소
